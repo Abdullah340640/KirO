@@ -1,0 +1,25 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# NLTK data (downloaded at runtime)
+nltk_data/
+
+# Output artifacts
+output/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
